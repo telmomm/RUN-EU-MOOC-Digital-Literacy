@@ -1,0 +1,6 @@
+---
+layout: default
+---
+{% assign module = site.html_pages | where: "layout", "module" | where: "module", page.module | first %}
+<p class="page-meta">{% include status.html key=page.status %}{% if page.optional %} · Optional{% endif %}{% if module %} · <a href="{{ module.official_url }}">Module on the course website</a>{% endif %}</p>
+{{ content }}

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<p class="page-meta">Completed: {% include module_count.html module=page.module %} · <a href="{{ page.official_url }}">Theory and practice exercise on the course website</a></p>
+{{ content }}
+<h2 id="my-work">My work</h2>
+{% assign items = site.html_pages | where: "module", page.module | where_exp: "p", "p.kind" | sort: "nav_order" %}
+<table>
+<thead><tr><th>Page</th><th>Status</th></tr></thead>
+<tbody>
+{% for p in items %}<tr><td><a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% if p.optional %} (optional){% endif %}</td><td>{% include status.html key=p.status %}</td></tr>
+{% endfor %}</tbody>
+</table>

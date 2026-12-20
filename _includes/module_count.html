@@ -1,0 +1,1 @@
+{% comment %} "done / total" of a module, optional tasks excluded {% endcomment %}{% assign items = site.html_pages | where: "module", include.module | where_exp: "p", "p.kind" | where_exp: "p", "p.optional != true" %}{% assign done = items | where: "status", "done" %}{{ done | size }} / {{ items | size }}

@@ -1,0 +1,31 @@
+title: Digital Literacy
+description: Learning portfolio of Telmo Miguel-Medina for the RUN-EU MOOC Digital Literacy
+lang: en
+author: Telmo Miguel-Medina
+
+# Change these two, and the link below, if the GitHub repository gets another name.
+repository: telmomm/mooc-digital-literacy
+baseurl: /mooc-digital-literacy
+url: https://telmomm.github.io
+
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-relative-links
+  - jekyll-seo-tag
+
+color_scheme: mooc
+search_enabled: true
+heading_anchors: true
+aux_links:
+  "Repository on GitHub":
+    - "https://github.com/telmomm/mooc-digital-literacy"
+footer_content: "Portfolio by Telmo Miguel-Medina. The course and its assignments belong to <a href=\"https://mooc-dg.sites.nhlstenden.com/en/home-nederlands/\">MOOC Digital Literacy</a> (© 2026). This is a participant's portfolio, not an official course site."
+
+exclude:
+  - Course
+  - README.md
+  - GUIDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

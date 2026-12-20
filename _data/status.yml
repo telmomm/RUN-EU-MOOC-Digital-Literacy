@@ -1,0 +1,9 @@
+not-started:
+  icon: ⬜
+  label: Not started
+in-progress:
+  icon: 🟨
+  label: In progress
+done:
+  icon: ✅
+  label: Completed
