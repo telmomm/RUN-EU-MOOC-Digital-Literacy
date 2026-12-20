@@ -11,7 +11,7 @@
 
 This repository is my learning portfolio for the **MOOC Digital Literacy**. It collects the tasks, reflections and products I create in each module, and the complete portfolio is my final submission for the course.
 
-**Read it online: <https://telmomm.github.io/mooc-digital-literacy/>**
+**Read it online: <https://telmomm.github.io/RUN-EU-MOOC-Digital-Literacy/>**
 
 ## Modules
 

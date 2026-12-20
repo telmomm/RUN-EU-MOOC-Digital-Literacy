@@ -29,10 +29,10 @@ Desde la carpeta del proyecto:
 git init -b main
 git add .
 git commit -m "Set up portfolio structure"
-gh repo create mooc-digital-literacy --public --source=. --push
+gh repo create RUN-EU-MOOC-Digital-Literacy --public --source=. --push
 ```
 
-Después, en GitHub: **Settings → Pages → Deploy from a branch → `main` / `(root)` → Save**. En unos minutos la web estará en <https://telmomm.github.io/mooc-digital-literacy/>.
+Después, en GitHub: **Settings → Pages → Deploy from a branch → `main` / `(root)` → Save**. En unos minutos la web estará en <https://telmomm.github.io/RUN-EU-MOOC-Digital-Literacy/>.
 
 Si eliges otro nombre para el repositorio, cámbialo también en `_config.yml` (`repository`, `baseurl` y el enlace del menú superior) y en `README.md`.
 
@@ -55,7 +55,7 @@ docker run --rm -it -p 4000:4000 -v "$PWD":/site -v mooc-gems:/usr/local/bundle 
   sh -c "bundle install && bundle exec jekyll serve --host 0.0.0.0"
 ```
 
-Abre <http://localhost:4000/mooc-digital-literacy/> y pulsa `Ctrl+C` en la terminal para terminar.
+Abre <http://localhost:4000/RUN-EU-MOOC-Digital-Literacy/> y pulsa `Ctrl+C` en la terminal para terminar.
 
 ## Antes de entregar
 
